@@ -7,11 +7,25 @@
     "venues": 37
   },
   {
+    "slug": "houston-tx",
+    "name": "Houston",
+    "state": "Texas",
+    "url": "https://findsaunaplunge.com/tx/houston-tx/",
+    "venues": 34
+  },
+  {
     "slug": "new-york-ny",
     "name": "New York",
     "state": "New York",
     "url": "https://findsaunaplunge.com/ny/new-york-ny/",
     "venues": 34
+  },
+  {
+    "slug": "denver-co",
+    "name": "Denver",
+    "state": "Colorado",
+    "url": "https://findsaunaplunge.com/co/denver-co/",
+    "venues": 30
   },
   {
     "slug": "atlanta-ga",
@@ -28,31 +42,10 @@
     "venues": 29
   },
   {
-    "slug": "denver-co",
-    "name": "Denver",
-    "state": "Colorado",
-    "url": "https://findsaunaplunge.com/co/denver-co/",
-    "venues": 29
-  },
-  {
     "slug": "phoenix-az",
     "name": "Phoenix",
     "state": "Arizona",
     "url": "https://findsaunaplunge.com/az/phoenix-az/",
-    "venues": 29
-  },
-  {
-    "slug": "houston-tx",
-    "name": "Houston",
-    "state": "Texas",
-    "url": "https://findsaunaplunge.com/tx/houston-tx/",
-    "venues": 28
-  },
-  {
-    "slug": "los-angeles-ca",
-    "name": "Los Angeles",
-    "state": "California",
-    "url": "https://findsaunaplunge.com/ca/los-angeles-ca/",
     "venues": 28
   },
   {
@@ -60,7 +53,21 @@
     "name": "Tampa",
     "state": "Florida",
     "url": "https://findsaunaplunge.com/fl/tampa-fl/",
+    "venues": 28
+  },
+  {
+    "slug": "los-angeles-ca",
+    "name": "Los Angeles",
+    "state": "California",
+    "url": "https://findsaunaplunge.com/ca/los-angeles-ca/",
     "venues": 27
+  },
+  {
+    "slug": "dallas-tx",
+    "name": "Dallas",
+    "state": "Texas",
+    "url": "https://findsaunaplunge.com/tx/dallas-tx/",
+    "venues": 26
   },
   {
     "slug": "miami-fl",
@@ -98,6 +105,20 @@
     "venues": 23
   },
   {
+    "slug": "fort-worth-tx",
+    "name": "Fort Worth",
+    "state": "Texas",
+    "url": "https://findsaunaplunge.com/tx/fort-worth-tx/",
+    "venues": 22
+  },
+  {
+    "slug": "san-antonio-tx",
+    "name": "San Antonio",
+    "state": "Texas",
+    "url": "https://findsaunaplunge.com/tx/san-antonio-tx/",
+    "venues": 21
+  },
+  {
     "slug": "nashville-tn",
     "name": "Nashville",
     "state": "Tennessee",
@@ -119,20 +140,6 @@
     "venues": 18
   },
   {
-    "slug": "dallas-tx",
-    "name": "Dallas",
-    "state": "Texas",
-    "url": "https://findsaunaplunge.com/tx/dallas-tx/",
-    "venues": 18
-  },
-  {
-    "slug": "san-antonio-tx",
-    "name": "San Antonio",
-    "state": "Texas",
-    "url": "https://findsaunaplunge.com/tx/san-antonio-tx/",
-    "venues": 18
-  },
-  {
     "slug": "washington-dc",
     "name": "Washington",
     "state": "District of Columbia",
@@ -147,17 +154,24 @@
     "venues": 17
   },
   {
-    "slug": "fort-worth-tx",
-    "name": "Fort Worth",
-    "state": "Texas",
-    "url": "https://findsaunaplunge.com/tx/fort-worth-tx/",
-    "venues": 16
-  },
-  {
     "slug": "portland-or",
     "name": "Portland",
     "state": "Oregon",
     "url": "https://findsaunaplunge.com/or/portland-or/",
     "venues": 13
+  },
+  {
+    "slug": "baltimore-md",
+    "name": "Baltimore",
+    "state": "Maryland",
+    "url": "https://findsaunaplunge.com/md/baltimore-md/",
+    "venues": 1
+  },
+  {
+    "slug": "northwest-arkansas-ar",
+    "name": "Northwest Arkansas",
+    "state": "Arkansas",
+    "url": "https://findsaunaplunge.com/ar/northwest-arkansas-ar/",
+    "venues": 1
   }
 ]
